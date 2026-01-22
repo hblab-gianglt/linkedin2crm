@@ -1,0 +1,1 @@
+The LinkedIn to Power Platform Connector allows users to quickly verify if a LinkedIn profile exists in their Microsoft Power Platform (Dataverse) CRM and save profile data directly to their CRM environment.
